@@ -29,4 +29,4 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 3000
-    http.server.ThreadingHTTPServer(("127.0.0.1", port), functools.partial(Handler, directory=str(SITE))).serve_forever()
+    http.server.ThreadingHTTPServer(("0.0.0.0", port), functools.partial(Handler, directory=str(SITE))).serve_forever()
